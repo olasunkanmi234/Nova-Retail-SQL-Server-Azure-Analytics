@@ -28,3 +28,20 @@ Implemented role-based access control (RBAC) using Microsoft SQL Server logins, 
 - Validated analyst access and reconciled business KPIs.
 
 [View Database Security Configuration](./02_Database_Security)
+
+## SQL Server Network Connectivity
+
+Configured and validated TCP/IP connectivity to simulate enterprise database access.
+
+### Key Achievements
+
+- Configured static TCP port 1433.
+- Verified localhost, hostname and private IPv4 connections.
+- Tested TCP port availability using PowerShell.
+- Established secure, restricted analyst database access.
+- Validated role-based permissions over TCP/IP.
+- Reconciled business KPIs across database connections.
+
+Network connectivity was simulated within a single-computer training environment.
+
+[View Network Connectivity Documentation](./02_Database_Security/Network_Connectivity.md)
