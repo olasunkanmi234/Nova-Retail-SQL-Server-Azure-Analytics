@@ -13,3 +13,18 @@ Completed comprehensive business performance analysis using Microsoft SQL Server
 - Cancellation Rate: 10%
 
 [View SQL Business Analysis and Results](./04_Business_Analysis)
+
+## Database Security and Analyst Access
+
+Implemented role-based access control (RBAC) using Microsoft SQL Server logins, database users, custom roles and schema-level permissions.
+
+### Key Achievements
+
+- Established a dedicated analyst connection.
+- Granted read-only access to Sales and Inventory.
+- Restricted access to HR and Finance.
+- Prevented unauthorised data modification and structural changes.
+- Configured 10 explicit permissions: 2 granted and 8 denied.
+- Validated analyst access and reconciled business KPIs.
+
+[View Database Security Configuration](./02_Database_Security)
