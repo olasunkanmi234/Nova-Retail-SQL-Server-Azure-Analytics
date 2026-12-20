@@ -1,0 +1,2 @@
+﻿TotalCustomers,TotalProducts,TotalOrders,DeliveredOrders,UnitsSold,GrossSales,TotalDiscounts,NetSalesRevenue,CostOfGoodsSold,GrossProfit,GrossProfitMarginPct,AverageOrderValue,CancellationRatePct
+30,24,600,420,2515,271301.00,2428.80,268872.20,146816.00,122056.20,45.40,640.17,10.00
