@@ -1,5 +1,5 @@
 # Local SQL Business Analysis
-
+ 
 ## Overview
 
 This analysis evaluates the 2025 business performance of Nova Retail UK Ltd using Microsoft SQL Server and a relational database containing 2,589 synthetic business records.
