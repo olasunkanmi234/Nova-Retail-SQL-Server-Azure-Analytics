@@ -74,5 +74,5 @@ This project uses synthetic data for educational and portfolio demonstration pur
 
 ## Files
 
-[Consolidated business analysis queries](./01_Local_SQL_Analysis.sql)
-[Executive KPI summary](./Business_KPI_Results.csv) 
+- [Consolidated business analysis queries](./01_Local_SQL_Analysis.sql)
+- [Executive KPI summary](./Business_KPI_Results.csv) 
