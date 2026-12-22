@@ -75,4 +75,40 @@ This project uses synthetic data for educational and portfolio demonstration pur
 ## Files
 
 - [Consolidated business analysis queries](./01_Local_SQL_Analysis.sql)
-- [Executive KPI summary](./Business_KPI_Results.csv) 
+- [Executive KPI summary](./Business_KPI_Results.csv)
+
+## Azure SQL Business Analysis
+
+Business analysis was performed directly on Microsoft Azure SQL Database using secure, read-only analyst access.
+
+### Analysis Areas
+
+- Sales performance
+- Profitability analysis
+- Monthly sales trends
+- Product category performance
+- Regional sales performance
+- Top five products by revenue
+- Inventory and stock management
+- Customer segmentation
+
+### Key Business Results
+
+| KPI | Result |
+|---|---:|
+| Delivered Orders | 420 |
+| Units Sold | 2,515 |
+| Gross Sales | £271,301.00 |
+| Total Discounts | £2,428.80 |
+| Net Sales Revenue | £268,872.20 |
+| Cost of Goods Sold | £146,816.00 |
+| Gross Profit | £122,056.20 |
+| Gross Profit Margin | 45.40% |
+| Average Order Value | £640.17 |
+
+The confirmed business KPIs match the local SQL Server results.
+
+### SQL Scripts
+
+- [Local SQL Analysis](./01_Local_SQL_Analysis.sql)
+- [Azure SQL Analysis](./02_Cloud_SQL_Analysis.sql)
