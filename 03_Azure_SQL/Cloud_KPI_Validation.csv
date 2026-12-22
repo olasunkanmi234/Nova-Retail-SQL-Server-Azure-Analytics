@@ -1,0 +1,7 @@
+KPI,LocalValue,AzureValue,Difference,ValidationStatus
+DeliveredOrders,420.00,420.00,0,PASS
+TotalUnitsSold,2515.00,2515.00,0,PASS
+GrossSales,271301.00,271301.00,0,PASS
+TotalDiscounts,2428.80,2428.80,0,PASS
+NetSalesRevenue,268872.20,268872.20,0,PASS
+COGS,146816.00,146816.00,0,PASS
