@@ -98,3 +98,33 @@ Implemented role-based access control (RBAC) using a contained database user and
 [03_Configure_Cloud_Security.sql](./03_Configure_Cloud_Security.sql)
 
 Passwords are excluded from the repository.
+
+## Azure Database Security and Business Analysis
+
+Implemented secure, role-based analyst access to Microsoft Azure SQL Database.
+
+- Configured a contained database user and custom security role.
+- Granted read-only access to Sales and Inventory.
+- Restricted access to sensitive HR and Finance data.
+- Verified analyst permissions and authentication.
+- Performed eight business analyses directly against the cloud database.
+- Reconciled key business performance metrics with local SQL Server results.
+
+## Project Workflow
+
+1. Database development in Microsoft SQL Server.
+2. Data generation and quality validation.
+3. Business analysis using T-SQL.
+4. Role-based database security.
+5. TCP/IP connectivity and network configuration.
+6. Migration to Microsoft Azure SQL Database.
+7. Cloud security and business analysis.
+8. Power BI data modelling and dashboard development — upcoming.
+
+## Project Status
+
+- SQL Server database development — Completed
+- Database security — Completed
+- Azure SQL migration — Completed
+- Cloud security — Completed
+- Cloud business analysis — Completed
