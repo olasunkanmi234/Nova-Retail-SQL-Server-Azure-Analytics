@@ -45,3 +45,25 @@ Configured and validated TCP/IP connectivity to simulate enterprise database acc
 Network connectivity was simulated within a single-computer training environment.
 
 [View Network Connectivity Documentation](./02_Database_Security/Network_Connectivity.md)
+
+## Stage 5 — Azure SQL Database Migration
+
+- Configured Microsoft Azure SQL Database.
+- Established cloud database connectivity using SSMS.
+- Migrated 4 business schemas, 8 tables and 2,589 records.
+- Validated primary keys, foreign keys and data integrity.
+- Reconciled business KPIs between local SQL Server and Azure SQL Database.
+
+### Migration Results
+
+| KPI | Value |
+|---|---:|
+| Delivered Orders | 420 |
+| Units Sold | 2,515 |
+| Gross Sales | £271,301.00 |
+| Net Sales Revenue | £268,872.20 |
+| Gross Profit | £122,056.20 |
+
+### Project Files
+
+[Azure SQL Migration and Validation](./03_Azure_SQL/)
