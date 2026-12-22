@@ -67,3 +67,34 @@ Network connectivity was simulated within a single-computer training environment
 ### Project Files
 
 [Azure SQL Migration and Validation](./03_Azure_SQL/)
+
+## Azure Database Security
+
+Implemented role-based access control (RBAC) using a contained database user and a custom database role.
+
+- Analyst user: `Nova_Cloud_Analyst`
+- Database role: `Nova_Cloud_Analyst_Role`
+- Authentication: SQL Server Authentication
+
+### Access Permissions
+
+| Schema | Access |
+|---|---|
+| Sales | Read-only |
+| Inventory | Read-only |
+| HR | SELECT denied |
+| Finance | SELECT denied |
+
+### Security Validation
+
+- Analyst authentication and role membership — PASS
+- Authorised access to five business tables — PASS
+- Access to HR and Finance restricted — PASS
+- Sales and Inventory data modification restricted — PASS
+- Table and view creation restricted — PASS
+
+### Security Script
+
+[03_Configure_Cloud_Security.sql](./03_Configure_Cloud_Security.sql)
+
+Passwords are excluded from the repository.
