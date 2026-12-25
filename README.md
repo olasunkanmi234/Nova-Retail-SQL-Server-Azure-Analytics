@@ -1,184 +1,105 @@
-## Local SQL Business Analysis
+# Nova Retail UK — SQL Server, Azure SQL & Power BI Analytics
 
-Completed comprehensive business performance analysis using Microsoft SQL Server, covering sales, profitability, customer behaviour, product performance, regional trends, order fulfilment, inventory and payments.
+## Project Overview
 
-### Key Results
+A business analytics project simulating the data infrastructure and reporting requirements of a UK retail company using synthetic business data.
 
-- Net Sales Revenue: £268,872.20
-- Gross Profit: £122,056.20
-- Gross Profit Margin: 45.40%
-- Total Orders: 600
-- Delivered Orders: 420
-- Average Order Value: £640.17
-- Cancellation Rate: 10%
+The project covers database development, SQL analysis, database security, network connectivity, cloud migration and interactive business intelligence reporting.
 
-[View SQL Business Analysis and Results](./04_Business_Analysis)
+## Tools & Technologies
 
-## Database Security and Analyst Access
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+- T-SQL
+- Azure SQL Database
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
+- GitHub
 
-Implemented role-based access control (RBAC) using Microsoft SQL Server logins, database users, custom roles and schema-level permissions.
+## Project Architecture
 
-### Key Achievements
+SQL Server → Azure SQL Database → Power BI → Business Insights
 
-- Established a dedicated analyst connection.
-- Granted read-only access to Sales and Inventory.
-- Restricted access to HR and Finance.
-- Prevented unauthorised data modification and structural changes.
-- Configured 10 explicit permissions: 2 granted and 8 denied.
-- Validated analyst access and reconciled business KPIs.
+## Project Implementation
 
-[View Database Security Configuration](./02_Database_Security)
+| Stage | Description |
+|---|---|
+| 1 | Relational database development |
+| 2 | SQL business analysis |
+| 3 | Role-based database security |
+| 4 | TCP/IP network connectivity testing |
+| 5 | Azure SQL database migration |
+| 6 | Cloud analyst access and permissions |
+| 7 | Cloud-based SQL business analysis |
+| 8 | Power BI modelling and reporting |
+| 9 | KPI validation and documentation |
 
-## SQL Server Network Connectivity
+## Database Overview
 
-Configured and validated TCP/IP connectivity to simulate enterprise database access.
+- 4 business schemas
+- 8 relational tables
+- 2,589 records
+- 8 primary keys
+- 7 foreign keys
 
-# Power BI Business Analysis
-
-## Overview
-
-An interactive business intelligence report developed for Nova Retail UK Ltd using synthetic retail data imported from Azure SQL Database.
-
-## Technical Implementation
-
-- Azure SQL Database connectivity using a restricted analyst account.
-- Power Query data preparation and quality checks.
-- Relational data modelling with six tables and five active relationships.
-- DAX (Data Analysis Expressions) measures and calculations.
-- Interactive dashboards and slicers.
-- KPI validation against SQL Server.
-
-## 1. Executive Overview
+## Key Business Results
 
 | KPI | Result |
 |---|---:|
 | Net Sales Revenue | £268,872.20 |
 | Gross Profit | £122,056.20 |
 | Gross Profit Margin | 45.40% |
+| Total Orders | 600 |
 | Delivered Orders | 420 |
 | Total Units Sold | 2,515 |
 | Average Order Value | £640.17 |
-
-![Executive Overview](Executive_Overview.png)
-
-## 2. Sales & Customer Analysis
-
-- 30 ordering customers.
-- 600 total orders.
-- 60 cancelled orders.
-- 10% order cancellation rate.
-- Revenue analysis by customer segment, region and product.
-
-![Sales and Customer Analysis](Sales_Customer_Analysis.png)
-
-## 3. Inventory Analysis
-
-| KPI | Result |
-|---|---:|
-| Total Products | 24 |
-| Total Stock Quantity | 1,249 |
+| Ordering Customers | 30 |
+| Order Cancellation Rate | 10% |
 | Inventory Value | £40,640.00 |
 | Products Requiring Restock | 5 |
 
-![Inventory Analysis](Inventory_Analysis.png)
+## Power BI Dashboards
 
-## Data Validation
+### Executive Overview
 
-Dashboard KPIs were cross-checked against the local SQL Server database. Inventory figures represent a stock snapshot rather than historical stock movements.
+![Executive Overview](06_Power_BI/Executive_Overview.png)
 
-## Tools Used
+### Sales & Customer Analysis
 
-- Microsoft Power BI Desktop
-- Power Query
-- DAX (Data Analysis Expressions)
-- Azure SQL Database
-- Microsoft SQL Server
-- SQL Server Management Studio (SSMS)
+![Sales and Customer Analysis](06_Power_BI/Sales_Customer_Analysis.png)
 
-### Key Achievements
+### Inventory Analysis
 
-- Configured static TCP port 1433.
-- Verified localhost, hostname and private IPv4 connections.
-- Tested TCP port availability using PowerShell.
-- Established secure, restricted analyst database access.
-- Validated role-based permissions over TCP/IP.
-- Reconciled business KPIs across database connections.
+![Inventory Analysis](06_Power_BI/Inventory_Analysis.png)
 
-Network connectivity was simulated within a single-computer training environment.
+## Repository Structure
 
-[View Network Connectivity Documentation](./02_Database_Security/Network_Connectivity.md)
-
-## Stage 5 — Azure SQL Database Migration
-
-- Configured Microsoft Azure SQL Database.
-- Established cloud database connectivity using SSMS.
-- Migrated 4 business schemas, 8 tables and 2,589 records.
-- Validated primary keys, foreign keys and data integrity.
-- Reconciled business KPIs between local SQL Server and Azure SQL Database.
-
-### Migration Results
-
-| KPI | Value |
-|---|---:|
-| Delivered Orders | 420 |
-| Units Sold | 2,515 |
-| Gross Sales | £271,301.00 |
-| Net Sales Revenue | £268,872.20 |
-| Gross Profit | £122,056.20 |
-
-### Project Files
-
-[Azure SQL Migration and Validation](./03_Azure_SQL/)
-
-## Azure Database Security
-
-Implemented role-based access control (RBAC) using a contained database user and a custom database role.
-
-- Analyst user: `Nova_Cloud_Analyst`
-- Database role: `Nova_Cloud_Analyst_Role`
-- Authentication: SQL Server Authentication
-
-### Access Permissions
-
-| Schema | Access |
+| Folder | Contents |
 |---|---|
-| Sales | Read-only |
-| Inventory | Read-only |
-| HR | SELECT denied |
-| Finance | SELECT denied |
+| [01_Database_Development](01_Database_Development) | Database creation, tables and data validation |
+| [02_Database_Security](02_Database_Security) | Analyst permissions and network connectivity |
+| [03_Azure_SQL](03_Azure_SQL) | Cloud migration, security and validation |
+| [04_Business_Analysis](04_Business_Analysis) | Local and cloud SQL analysis |
+| [05_Documentation](05_Documentation) | Database documentation and diagrams |
+| [06_Power_BI](06_Power_BI) | Interactive reports and KPI validation |
 
-### Security Validation
+## Key Skills Demonstrated
 
-- Analyst authentication and role membership — PASS
-- Authorised access to five business tables — PASS
-- Access to HR and Finance restricted — PASS
-- Sales and Inventory data modification restricted — PASS
-- Table and view creation restricted — PASS
+- Relational database design
+- SQL querying and business analysis
+- Database security and access control
+- Cloud database migration
+- Data cleaning and transformation
+- Data modelling
+- Business intelligence reporting
+- KPI development and validation
+- Business insight communication
 
-### Security Script
+## Author
 
-[03_Configure_Cloud_Security.sql](./03_Configure_Cloud_Security.sql)
+**Olasunkanmi David Adisa**
 
-Passwords are excluded from the repository.
+MSc Big Data Analytics
 
-## Azure Database Security and Business Analysis
-
-Implemented secure, role-based analyst access to Microsoft Azure SQL Database.
-
-- Configured a contained database user and custom security role.
-- Granted read-only access to Sales and Inventory.
-- Restricted access to sensitive HR and Finance data.
-- Verified analyst permissions and authentication.
-- Performed eight business analyses directly against the cloud database.
-- Reconciled key business performance metrics with local SQL Server results.
-
-## Project Workflow
-
-1. Database development in Microsoft SQL Server.
-2. Data generation and quality validation.
-3. Business analysis using T-SQL.
-4. Role-based database security.
-5. TCP/IP connectivity and network configuration.
-6. Migration to Microsoft Azure SQL Database.
-7. Cloud security and business analysis.
-8. Power BI data modelling and dashboard development — upcoming.
+Data Analyst | SQL | Python | Power BI | Excel | Azure
